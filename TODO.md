@@ -22,7 +22,7 @@
 - [ ] More data processors (e.g sentiment, data shaping)
 - [ ] Add section to allow users to import apps from other user repos
 - [ ] change size of the port when come near to it.
-
+- [ ] ensure that clicking on icon on nodes in workspace still allows user to drag
 
 # mozfest example apps
 
