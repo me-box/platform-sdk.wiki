@@ -1,0 +1,35 @@
+# for mozfest (critical)
+
+- [ ] Move test screen to its own app to reduce clutter on the editor (and allow future enhancements, such as control over mock data)
+- [ ] Check output of manifest meets with current spec
+- [ ] Support historical (non-mqtt) queries
+- [ ] Support actuation
+- [ ] Show other outputs in test app (e.g bulbs) - or show within editor
+- [ ] Adjust x,y mouse pointer when screen has scrolled
+- [ ] Improve the load/save app workflow
+- [ ] Add options for charts
+- [ ] Deal with init of charts (if init message is lost at start, then cannot format chart, but wasteful to send with every data update)
+- [ ] Remove mobile phone / Test manager - unless still needed / popout?
+- [ ] add support for deleting packages
+
+# for mozfest (nice to have)
+
+- [ ] More data processors (e.g sentiment, data shaping)
+- [ ] Add section to allow users to import apps from other user repos
+- [ ] change size of the port when come near to it.
+
+
+# mozfest example apps
+
+Sentiment gauge – pull in tweets from mozfest, analyse for sentiment and output to a gauge chart!
+Image manipulation - take picture and process (count faces? / analyse / warp)
+Data charts (environmental sensors)
+
+# other improvements
+
+- [ ] Change the position of items on the mobile screen by adjusting position of item in flow? OR make a draggable grid in the webapp init to control layout.  This is the start of providing more control over the look and feel of apps running within databox companion app.
+- [ ] Make time series chart interactive - change max readings / toggle datasources
+- [ ] 'Home' app screen that mimics iPhone - i.e iconswheer individual apps can be selected
+- [ ] skinning the dev environment to fully customise look (e.g unibox)
+
+
