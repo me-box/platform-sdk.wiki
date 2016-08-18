@@ -15,6 +15,7 @@
 
 # for mozfest (nice to have)
 
+- [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
 - [ ] Add in the debug node
 - [ ] ensure that the inputs node works (or remove) and support manual injection of data
 - [ ] Improve the 'function' node (analyse for syntax errors)
