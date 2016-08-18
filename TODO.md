@@ -11,11 +11,12 @@
 - [ ] Deal with init of charts (if init message is lost at start, then cannot format chart, but wasteful to send with every data update)
 - [ ] Remove mobile phone / Test manager - unless still needed / popout?
 - [ ] add support for deleting packages
-- [ ] ensure that the inputs node works (or remove) and support manual injection of data
+
 
 # for mozfest (nice to have)
 
 - [ ] Add in the debug node
+- [ ] ensure that the inputs node works (or remove) and support manual injection of data
 - [ ] Improve the 'function' node (analyse for syntax errors)
 - [ ] More data processors (e.g sentiment, data shaping)
 - [ ] Add section to allow users to import apps from other user repos
