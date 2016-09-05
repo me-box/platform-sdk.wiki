@@ -29,6 +29,7 @@
 Sentiment gauge – pull in tweets from mozfest, analyse for sentiment and output to a gauge chart!
 Image manipulation - take picture and process (count faces? / analyse / warp)
 Data charts (environmental sensors)
+reveal next line of story when (shake phone / move smatchula / punch pressure sensor?) - show story (next line or appended) and annotated gauge.
 
 # other improvements
 
