@@ -5,7 +5,7 @@
 - [ ] Support historical (non-mqtt) queries
 - [ ] Support actuation
 - [ ] Show other outputs in test app (e.g bulbs) - or show within editor
-- [ ] Adjust x,y mouse pointer when screen has scrolled
+- [x] Adjust x,y mouse pointer when screen has scrolled
 - [ ] Improve the load/save app workflow
 - [ ] Add options for charts
 - [ ] Deal with init of charts (if init message is lost at start, then cannot format chart, but wasteful to send with every data update)
@@ -23,6 +23,8 @@
 - [ ] Add section to allow users to import apps from other user repos
 - [ ] change size of the port when come near to it.
 - [ ] ensure that clicking on icon on nodes in workspace still allows user to drag
+- [ ] Change the position of items on the mobile screen by adjusting position of item in flow? OR make a draggable grid in the webapp init to control layout.  This is the start of providing more control over the look and feel of apps running within databox companion app.
+- [ ] Frontend for mock data creator
 
 # mozfest example apps
 
@@ -34,7 +36,7 @@ dice image recognition - tie to two gauges.
 
 # other improvements
 
-- [ ] Change the position of items on the mobile screen by adjusting position of item in flow? OR make a draggable grid in the webapp init to control layout.  This is the start of providing more control over the look and feel of apps running within databox companion app.
+
 - [ ] Make time series chart interactive - change max readings / toggle datasources
 - [ ] 'Home' app screen that mimics iPhone - i.e iconswheer individual apps can be selected
 - [ ] skinning the dev environment to fully customise look (e.g unibox)
