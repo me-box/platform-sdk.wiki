@@ -8,20 +8,21 @@
 - [x] Adjust x,y mouse pointer when screen has scrolled
 - [ ] Improve the load/save app workflow
 - [ ] Add options for charts
-- [ ] Deal with init of charts (if init message is lost at start, then cannot format chart, but wasteful to send with every data update)
-- [ ] Remove mobile phone / Test manager - unless still needed / popout?
+- [x] Deal with init of charts (if init message is lost at start, then cannot format chart, but wasteful to send with every data update)
+- [x] Remove mobile phone / Test manager - unless still needed / popout?
 - [ ] add support for deleting packages
-- [ ] browser testing - minimum safari/firefox/chrome
+- [x] browser testing - minimum safari/firefox/chrome
 - [ ] tutorial on building apps
 
 # for mozfest (nice to have)
 
 - [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
 - [ ] Add in the debug node
-- [ ] ensure that the inputs node works (or remove) and support manual injection of data
+- [x] ensure that the inputs node works (or remove)
+- [ ] support manual injection of data
 - [ ] Improve the 'function' node (analyse for syntax errors)
 - [ ] More data processors (e.g sentiment, data shaping)
-- [ ] Add section to allow users to import apps from other user repos
+- [x] Add section to allow users to import apps from other user repos
 - [ ] change size of the port when come near to it.
 - [ ] ensure that clicking on icon on nodes in workspace still allows user to drag
 - [x] Change the position of items on the mobile screen by adjusting position of item in flow? OR make a draggable grid in the webapp init to control layout.  This is the start of providing more control over the look and feel of apps running within databox companion app.
