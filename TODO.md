@@ -1,5 +1,6 @@
 # for mozfest (critical)
 
+- [ ] HOSTING
 - [x] Move test screen to its own app to reduce clutter on the editor 
 - [ ] Check output of manifest meets with current spec
 - [ ] Support historical (non-mqtt) queries
@@ -13,6 +14,7 @@
 - [ ] add support for deleting packages
 - [x] browser testing - minimum safari/firefox/chrome
 - [ ] tutorial on building apps
+- [ ] input checks on app names, repos etc
 
 # for mozfest (nice to have)
 
