@@ -29,6 +29,7 @@
 - [ ] Frontend for mock data creator
 - [ ] Maps output
 - [ ] Save ongoing local copy of current work
+- [ ] undo
 
 # mozfest example apps
 
