@@ -3,7 +3,7 @@
 - [ ] HOSTING
 - [x] ensure screen re-render when resizing apps in databox
 - [x] Move test screen to its own app to reduce clutter on the editor 
-- [ ] Check output of manifest meets with current spec
+- [x] Check output of manifest meets with current spec
 - [ ] Support historical (non-mqtt) queries
 - [ ] Support actuation
 - [ ] Show other outputs in test app (e.g bulbs) - or show within editor?
