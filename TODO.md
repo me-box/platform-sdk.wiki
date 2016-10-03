@@ -23,7 +23,7 @@
 - [ ] Add in the debug node
 - [x] ensure that the inputs node works (or remove)
 - [ ] support manual injection of data
-- [ ] Improve the 'function' node (analyse for syntax errors)
+- [x] Improve the 'function' node (analyse for syntax errors)
 - [ ] More data processors (e.g sentiment, data shaping)
 - [x] Add section to allow users to import apps from other user repos
 - [ ] change size of the port when come near to it.
