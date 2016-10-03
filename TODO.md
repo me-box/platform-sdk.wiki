@@ -12,7 +12,7 @@
 - [ ] Add options for charts
 - [x] Deal with init of charts (if init message is lost at start, then cannot format chart, but wasteful to send with every data update)
 - [x] Remove mobile phone / Test manager - unless still needed / popout?
-- [ ] add support for deleting packages
+- [x] add support for deleting packages
 - [x] browser testing - minimum safari/firefox/chrome
 - [ ] tutorial on building apps
 - [ ] input checks on app names, repos etc
