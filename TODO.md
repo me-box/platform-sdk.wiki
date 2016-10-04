@@ -27,7 +27,7 @@
 - [ ] More data processors (e.g sentiment, data shaping)
 - [x] Add section to allow users to import apps from other user repos
 - [ ] change size of the port when come near to it.
-- [ ] ensure that clicking on icon on nodes in workspace still allows user to drag
+- [x] ensure that clicking on icon on nodes in workspace still allows user to drag
 - [x] Change the position of items on the mobile screen by adjusting position of item in flow? OR make a draggable grid in the webapp init to control layout.  This is the start of providing more control over the look and feel of apps running within databox companion app.
 - [ ] Frontend for mock data creator
 - [ ] Maps output
