@@ -16,7 +16,7 @@
 - [x] browser testing - minimum safari/firefox/chrome
 - [ ] tutorial on building apps
 - [ ] input checks on app names, repos etc
-- [ ] if publish before save, ensure that repo is created/committed before container build
+- [x] if publish before save, ensure that repo is created/committed before container build
 # for mozfest (nice to have)
 
 - [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
