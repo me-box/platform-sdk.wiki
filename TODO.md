@@ -33,7 +33,7 @@
 - [ ] Maps output
 - [ ] Save ongoing local copy of current work
 - [ ] undo
-- [ ] show format of the input data in functions
+- [ ] show format of the input data and expected outputs in functions
 
 # mozfest example apps
 
