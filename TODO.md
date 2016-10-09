@@ -34,7 +34,7 @@
 - [ ] Save ongoing local copy of current work
 - [ ] undo
 - [ ] show format of the input data and expected outputs in functions
-
+- [ ] pre-write function skeleton
 # mozfest example apps
 
 Sentiment gauge – pull in tweets from mozfest, analyse for sentiment and output to a gauge chart!
