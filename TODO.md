@@ -47,7 +47,6 @@ dice image recognition - tie to two gauges.
 
 
 - [ ] Make time series chart interactive - change max readings / toggle datasources
-- [ ] 'Home' app screen that mimics iPhone - i.e iconswheer individual apps can be selected
 - [ ] skinning the dev environment to fully customise look (e.g unibox)
 - [ ] make functions saveable and usable as nodes
 - [ ] support libraries - do npm install on container build
