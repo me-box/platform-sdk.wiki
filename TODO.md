@@ -45,7 +45,7 @@ dice image recognition - tie to two gauges.
 
 # other improvements
 
-
+- [ ] Show console.logs from node-red on the testing screens
 - [ ] Make time series chart interactive - change max readings / toggle datasources
 - [ ] skinning the dev environment to fully customise look (e.g unibox)
 - [ ] make functions saveable and usable as nodes
