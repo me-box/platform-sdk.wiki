@@ -11,6 +11,7 @@
 - [x] Improve the load/save app workflow
 - [ ] Add options for charts
 - [x] Deal with init of charts (if init message is lost at start, then cannot format chart, but wasteful to send with every data update)
+- [ ] Make sure users can re-publish apps from repos that are not theirs
 - [x] Remove mobile phone / Test manager - unless still needed / popout?
 - [x] add support for deleting packages
 - [x] browser testing - minimum safari/firefox/chrome
