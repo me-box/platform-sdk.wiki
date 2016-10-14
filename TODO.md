@@ -19,6 +19,7 @@
 - [ ] input checks on app names, repos etc
 - [x] if publish before save, ensure that repo is created/committed before container build
 # for mozfest (nice to have)
+- [ ] screen cast tutorial
 
 - [ ] send reset on node end so ui knows to reset when testing
 - [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
