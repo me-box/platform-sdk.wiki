@@ -20,6 +20,7 @@
 - [x] if publish before save, ensure that repo is created/committed before container build
 # for mozfest (nice to have)
 
+- [ ] send reset on node end so ui knows to reset when testing
 - [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
 - [ ] Add in the debug node
 - [x] ensure that the inputs node works (or remove)
