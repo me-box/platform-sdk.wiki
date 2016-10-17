@@ -2,6 +2,8 @@
 
 - [ ] HOSTING
 - [ ] load test
+- [ ] create notification node
+- [x] show/hide function inputs and outputs
 - [x] ensure screen re-render when resizing apps in databox
 - [x] Move test screen to its own app to reduce clutter on the editor 
 - [x] Check output of manifest meets with current spec
