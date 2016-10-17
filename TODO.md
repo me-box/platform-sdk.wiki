@@ -1,6 +1,7 @@
 # for mozfest (critical)
 
 - [ ] HOSTING
+- [ ] load test
 - [x] ensure screen re-render when resizing apps in databox
 - [x] Move test screen to its own app to reduce clutter on the editor 
 - [x] Check output of manifest meets with current spec
@@ -52,6 +53,6 @@ dice image recognition - tie to two gauges.
 - [ ] Make time series chart interactive - change max readings / toggle datasources
 - [ ] skinning the dev environment to fully customise look (e.g unibox)
 - [ ] make functions saveable and usable as nodes
-- [ ] support libraries - do npm install on container build
+- [x] support libraries - do npm install on container build
 
 
