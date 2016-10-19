@@ -21,9 +21,10 @@
 - [ ] tutorial on building apps
 - [ ] input checks on app names, repos etc
 - [x] if publish before save, ensure that repo is created/committed before container build
+- [ ] ensure can handle 0 tags when publishing
+
 # for mozfest (nice to have)
 - [ ] screen cast tutorial
-
 - [ ] send reset on node end so ui knows to reset when testing
 - [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
 - [ ] Add in the debug node
@@ -41,6 +42,7 @@
 - [ ] undo
 - [ ] show format of the input data and expected outputs in functions
 - [ ] pre-write function skeleton
+
 # mozfest example apps
 
 Sentiment gauge – pull in tweets from mozfest, analyse for sentiment and output to a gauge chart!
