@@ -24,6 +24,7 @@
 - [ ] ensure can handle 0 tags when publishing
 
 # for mozfest (nice to have)
+- [ ] differentiate between compulsory and non compulsory in input/output schemas
 - [ ] screen cast tutorial
 - [ ] send reset on node end so ui knows to reset when testing
 - [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
