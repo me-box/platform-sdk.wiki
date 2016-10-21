@@ -1,6 +1,6 @@
 # for mozfest (critical)
 
-- [ ] HOSTING
+- [x] HOSTING
 - [ ] load test
 - [ ] create notification node
 - [x] show/hide function inputs and outputs
@@ -14,22 +14,22 @@
 - [x] Improve the load/save app workflow
 - [ ] Add options for charts
 - [x] Deal with init of charts (if init message is lost at start, then cannot format chart, but wasteful to send with every data update)
-- [ ] Make sure users can re-publish apps from repos that are not theirs
+- [x] Make sure users can re-publish apps from repos that are not theirs
 - [x] Remove mobile phone / Test manager - unless still needed / popout?
 - [x] add support for deleting packages
 - [x] browser testing - minimum safari/firefox/chrome
 - [ ] tutorial on building apps
 - [ ] input checks on app names, repos etc
 - [x] if publish before save, ensure that repo is created/committed before container build
-- [ ] ensure can handle 0 tags when publishing
-- [ ] ensure re-publishing builds container from scratch
+- [x] ensure can handle 0 tags when publishing
+- [x] ensure re-publishing builds container from scratch
 
 # for mozfest (nice to have)
 - [ ] differentiate between compulsory and non compulsory in input/output schemas
 - [ ] screen cast tutorial
 - [ ] send reset on node end so ui knows to reset when testing
 - [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
-- [ ] Add in the debug node
+- [x] Add in the debug node
 - [x] ensure that the inputs node works (or remove)
 - [ ] support manual injection of data
 - [x] Improve the 'function' node (analyse for syntax errors)
@@ -42,7 +42,7 @@
 - [ ] Maps output
 - [ ] Save ongoing local copy of current work
 - [ ] undo
-- [ ] show format of the input data and expected outputs in functions
+- [x] show format of the input data and expected outputs in functions
 - [ ] pre-write function skeleton
 
 # mozfest example apps
