@@ -23,6 +23,7 @@
 - [x] if publish before save, ensure that repo is created/committed before container build
 - [x] ensure can handle 0 tags when publishing
 - [x] ensure re-publishing builds container from scratch
+- [ ] when load saved repo then change name, disregard sha and create new app
 
 # for mozfest (nice to have)
 - [ ] differentiate between compulsory and non compulsory in input/output schemas
