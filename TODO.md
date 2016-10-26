@@ -24,7 +24,7 @@
 - [x] ensure can handle 0 tags when publishing
 - [x] ensure re-publishing builds container from scratch
 - [ ] when load saved repo then change name, disregard sha and create new app
-- [ ] get rid of mosquitto
+- [x] get rid of mosquitto
 
 # for mozfest (nice to have)
 - [ ] differentiate between compulsory and non compulsory in input/output schemas
