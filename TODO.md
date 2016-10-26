@@ -2,14 +2,14 @@
 
 - [x] HOSTING
 - [ ] load test
-- [ ] create notification node
+- [x] create notification node
 - [x] show/hide function inputs and outputs
 - [x] ensure screen re-render when resizing apps in databox
 - [x] Move test screen to its own app to reduce clutter on the editor 
 - [x] Check output of manifest meets with current spec
-- [ ] Support historical (non-mqtt) queries
-- [ ] Support actuation
-- [ ] Show other outputs in test app (e.g bulbs) - or show within editor?
+- [x] Support historical (non-mqtt) queries
+- [x] Support actuation
+- [x] Show other outputs in test app (e.g bulbs) - or show within editor?
 - [x] Adjust x,y mouse pointer when screen has scrolled
 - [x] Improve the load/save app workflow
 - [ ] Add options for charts
@@ -28,13 +28,13 @@
 # for mozfest (nice to have)
 - [ ] differentiate between compulsory and non compulsory in input/output schemas
 - [ ] screen cast tutorial
-- [ ] send reset on node end so ui knows to reset when testing
+- [x] send reset on node end so ui knows to reset when testing
 - [ ] Make it possible to annotate charts (e.g add lines to show interesting limits)
 - [x] Add in the debug node
 - [x] ensure that the inputs node works (or remove)
 - [ ] support manual injection of data
 - [x] Improve the 'function' node (analyse for syntax errors)
-- [ ] More data processors (e.g sentiment, data shaping)
+- [x] More data processors (e.g sentiment, data shaping)
 - [x] Add section to allow users to import apps from other user repos
 - [ ] change size of the port when come near to it.
 - [x] ensure that clicking on icon on nodes in workspace still allows user to drag
@@ -45,6 +45,7 @@
 - [ ] undo
 - [x] show format of the input data and expected outputs in functions
 - [ ] pre-write function skeleton
+- [ ] support export templates for coders to take and build app
 
 # mozfest example apps
 
