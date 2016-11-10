@@ -66,3 +66,4 @@ dice image recognition - tie to two gauges.
 - [ ] show data rate
 - [ ] lessons (screencasts) itegrated into dev envrionment
 - [ ] 'getting started' projects integrated into dev environnment
+- [ ] ensure published projects can be shared as a link
