@@ -63,5 +63,6 @@ dice image recognition - tie to two gauges.
 - [ ] skinning the dev environment to fully customise look (e.g unibox)
 - [ ] make functions saveable and usable as nodes
 - [x] support libraries - do npm install on container build
-- [x] show data rate
-
+- [ ] show data rate
+- [ ] lessons (screencasts) itegrated into dev envrionment
+- [ ] 'getting started' projects integrated into dev environnment
