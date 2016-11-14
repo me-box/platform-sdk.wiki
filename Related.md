@@ -1,0 +1,12 @@
+* openHab - The openHAB project is split into two parts: openhab runtime , which you will actually run on your server and which does the ‘real’ work and openhab designer which is more or less a configuration tool for the openhab runtime. It comes with user-friendly editors to configure your runtime, to define your UIs and to implement your rules.
+* LabView - Heavyweight commercial software.
+* Thingspeak - Data collection & Storage
+* Noflo - node redesque but more dev/code oriented
+* Max 6 / Max MSP - for music - pretty nice
+* Quartz Composer - Xcode 
+* Mee Moo - web based flow based - descriptive inputs outputs.
+* IFTTT
+* Trigger Happy - open source IFTTT
+* ThingSpeak
+* Quadrigram - Data viz (stories)
+* Noodl - Experience design platform for iot - quite slick- chrome plugin
