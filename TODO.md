@@ -46,6 +46,7 @@
 - [ ] undo
 - [x] show format of the input data and expected outputs in functions
 - [ ] pre-write function skeleton
+  - select attributes of inputs outputs and have code generate?
 - [ ] support export templates for coders to take and build app
 
 # mozfest example apps
