@@ -5,7 +5,7 @@
 * Max 6 / Max MSP - for music - pretty nice
 * Quartz Composer - Xcode 
 * Mee Moo - web based flow based - descriptive inputs outputs.
-* IFTTT
+* IFTTT / Zapier / Bip.io
 * Trigger Happy - open source IFTTT
 * ThingSpeak
 * Quadrigram - Data viz (stories)
