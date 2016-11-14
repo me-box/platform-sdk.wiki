@@ -65,5 +65,8 @@ dice image recognition - tie to two gauges.
 - [x] support libraries - do npm install on container build
 - [ ] show data rate
 - [ ] lessons (screencasts) itegrated into dev envrionment
+  - no-code tutorials
+  - code tutorials
+  - export function tutorials      
 - [ ] 'getting started' projects integrated into dev environnment
 - [ ] ensure published projects can be shared as a link
