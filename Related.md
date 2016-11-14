@@ -19,3 +19,8 @@ Lightweight FBP
 * http://strawjs.com/
 * https://github.com/brodavi/rhei.js
 * https://github.com/msgflo/msgflo
+
+non-flow based guis
+
+* Scratch (MIT)
+* Blockly (Google)
