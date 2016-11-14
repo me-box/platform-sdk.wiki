@@ -66,6 +66,7 @@ dice image recognition - tie to two gauges.
 - [ ] show data rate
 - [ ] lessons (screencasts) itegrated into dev envrionment
   - no-code tutorials
+  - data viz tutorials 
   - code tutorials
   - export function tutorials      
 - [ ] 'getting started' projects integrated into dev environnment
