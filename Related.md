@@ -12,8 +12,9 @@
 * Noodl - Experience design platform for iot - quite slick- chrome plugin
 * StreamTools (http://nytlabs.com/streamtools/) - Streamtools is a new, open source project by The New York Times R&D Lab which provides a general purpose, graphical tool for dealing with streams of data.
 * http://jsmaker.com/jsmaker/ - 1990esque looks
+* https://warewolf.io/ hmmm - interfaces at: https://vimeo.com/189743260?from=outro-embed and some dodgy looking marketing claims on website.
 
 Lightweight FBP
 
-http://strawjs.com/
-https://github.com/brodavi/rhei.js
+* http://strawjs.com/
+* https://github.com/brodavi/rhei.js
