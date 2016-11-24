@@ -73,3 +73,4 @@ dice image recognition - tie to two gauges.
 - [ ] 'getting started' projects integrated into dev environnment
 - [ ] ensure published projects can be shared as a link
 - [ ] use json-schema to define function inputs and outputs
+- [ ] delete press on node edit bubbles to node underneath.
