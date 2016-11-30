@@ -76,5 +76,7 @@ dice image recognition - tie to two gauges.
 - [ ] do type checking / analysis of functions against jsonschema
 - [ ] incorporate test data in datasource definitions
 - [ ] reduce the size of nodered containers (test and production)
+- [ ] full UI design for app output (see noodl for example approach)
+
 #Bugs
 - [ ] delete press on node edit bubbles to node underneath.
