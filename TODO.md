@@ -75,6 +75,6 @@ dice image recognition - tie to two gauges.
 - [ ] use json-schema to define function inputs and outputs
 - [ ] do type checking / analysis of functions against jsonschema
 - [ ] incorporate test data in datasource definitions
-
+- [ ] reduce the size of nodered containers (test and production)
 #Bugs
 - [ ] delete press on node edit bubbles to node underneath.
