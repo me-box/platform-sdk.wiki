@@ -78,6 +78,7 @@ dice image recognition - tie to two gauges.
 - [ ] reduce the size of nodered containers (test and production)
 - [ ] full UI design for app output (see noodl for example approach)
 - [ ] ability to split outputs from a node rather than assume whole object - this will make it easier to manage the flow of data through an app
+- [ ] can we simulate data through an app clientside (i.e. without access to server)
 
 #Bugs
 - [ ] delete press on node edit bubbles to node underneath.
