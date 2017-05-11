@@ -83,8 +83,10 @@ dice image recognition - tie to two gauges.
 
 #Bugs
 - [ ] delete press on node edit bubbles to node underneath.
+- [ ] if docker build dies (e.g. cannot create container because running) nodejs stops.
 
 #UIBUIDLER STUFF
+
 - [ ] create the option to save 'scenes' as things independent of flows
 - [ ] pass in screen dimensions to functions
 - [ ] get rid of app toolbar in live/test view
